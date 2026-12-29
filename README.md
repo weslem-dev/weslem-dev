@@ -30,7 +30,7 @@ Projeto de arquitetura do MusicVibe em DDD e hexagonal: contextos delimitados, d
 
 ## Tecnologias
 
-| | |
+| Área | Tecnologias |
 |---|---|
 | **Back-end** | Node.js, TypeScript, Express, Fastify, C#, .NET |
 | **Front-end** | JavaScript, React, Vue, HTML, CSS |
