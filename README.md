@@ -18,6 +18,16 @@ Sistema de atendimento jurídico por WhatsApp para escritórios de advocacia, qu
 
 `TypeScript` `Node.js` `Fastify` `PostgreSQL` `React` `Claude API` `WhatsApp Cloud API` `Docker` `Vitest`
 
+### CorteCerto · em desenvolvimento
+Sistema para mercados, açougues e frigoríficos descobrirem o custo real de cada corte na desossa. A partir do valor pago e do peso dos cortes, calcula custo, preço mínimo e preço sugerido por quilo. Desenvolvo em dupla, e o código é privado.
+
+- Motor de cálculo em TypeScript puro, separado do framework e com testes unitários
+- Cada compra guarda os custos e impostos do dia, então mudar um preço hoje não altera resultados antigos
+- Várias empresas no mesmo sistema, com acesso por papel e histórico de alterações
+- Testes de ponta a ponta com PostgreSQL real e integração contínua no GitHub Actions
+
+`TypeScript` `NestJS` `TypeORM` `PostgreSQL` `React` `TanStack Query` `Docker` `Jest`
+
 ### [MusicVibe](https://github.com/weslem-dev/musicvibe)
 Plataforma full stack para publicar e ouvir música autoral: upload, streaming com `Range`, playlists, busca, notificações, denúncias e painel de administração.
 
@@ -32,7 +42,7 @@ Projeto de arquitetura do MusicVibe em DDD e hexagonal: contextos delimitados, d
 
 | Área | Tecnologias |
 |---|---|
-| **Back-end** | Node.js, TypeScript, Express, Fastify, C#, .NET |
+| **Back-end** | Node.js, TypeScript, Express, NestJS, Fastify, C#, .NET |
 | **Front-end** | JavaScript, React, Vue, HTML, CSS |
 | **Dados** | SQL, PostgreSQL, MySQL, BI |
 | **Arquitetura e ferramentas** | REST, DDD, integrações, Docker, Git, BPMN |
